@@ -1,0 +1,1 @@
+ALTER TABLE public.contracts ALTER COLUMN deal_id DROP NOT NULL;
